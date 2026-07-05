@@ -61,3 +61,7 @@ Elastic2026 is a fork of Elastic2025 by Sebastien Mille and Ben Binaee.
 Elastic2025 is based on Elastic2022 by Sebastien Mille.
 
 This theme is licensed under Creative Commons Attribution-ShareAlike 3.0.
+
+## Credits
+
+- Commits `c14403d` through `cdb0be9` (35 commits, on top of `e54548a`, the last commit this fork was taken from) by [Zdenek Hasek (@zdehasek)](https://github.com/zdehasek), from [zdehasek/Elastic2026](https://github.com/zdehasek/Elastic2026), added to this repo. Tip commit: [cdb0be9](https://github.com/zdehasek/Elastic2026/commit/cdb0be93effc41773232eb9709690985edb7ad36) "Deduplicate mail compose FAB".
